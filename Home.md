@@ -1,0 +1,1 @@
+Welcome to the OpenAgent Wiki. Here, you will find instructions on how to install it, how to add the project to Eclipse, how to make your own OpenAgent character, and more.
