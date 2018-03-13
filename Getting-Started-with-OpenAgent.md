@@ -12,7 +12,7 @@ import openagent.api.javafx.*;
 public class Testing implements AgentApplication {
 	
 	public static void main(String[] args) {
-		
+		OpenAgent.launchApplication(Characters.PEEDY, Testing.class);
 	}
 
 	@Override
@@ -27,3 +27,5 @@ public class Testing implements AgentApplication {
 
 }
 ```
+3. Fill in the methods with your code.
+4. Having trouble? Check out the Common Problems page.
