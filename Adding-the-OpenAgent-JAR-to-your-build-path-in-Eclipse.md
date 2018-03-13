@@ -3,4 +3,4 @@
 3. Add the OpenAgent JAR file to your new lib folder.
 4. Click your project, and press the <kbd>F5</kbd> key. This will reload the project.
 5. Open the "lib" folder, and right-click the OpenAgent JAR file. Mouse over "Build path", and click "Add to Build Path".
-6. To get started making an application with OpenAgent, check out this doc.
+6. To get started making an application with OpenAgent, [[check out this doc|Getting Started with OpenAgent]].
