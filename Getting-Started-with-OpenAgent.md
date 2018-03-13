@@ -8,6 +8,7 @@ After you've added OpenAgent to your project, do this:
 import javax.swing.JFrame;
 
 import openagent.api.javafx.*;
+import openagent.api.Characters;
 
 public class Testing implements AgentApplication {
 	
