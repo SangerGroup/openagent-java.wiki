@@ -3,6 +3,7 @@ After you've added OpenAgent to your project, do this:
 
 1. Add `implements AgentApplication` to your class definition. Your class line should look like this: `public class <project name> implements AgentApplication {`
 2. Override the OpenAgent methods with these signatures: `public void configure(JFrame, FXAgent)`, and `public void show(JFrame, FXAgent)`. An empty OpenAgent application looks like this:
+
 `import javax.swing.JFrame;
 
 import openagent.api.javafx.*;
