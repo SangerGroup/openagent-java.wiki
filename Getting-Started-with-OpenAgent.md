@@ -28,5 +28,5 @@ public class Testing implements AgentApplication {
 
 }
 ```
-3. [[Read the FXAgent documentation|The methods of openagent.api.javafx.FXAgent]]
+3. [[Read the FXAgent documentation|The methods of openagent.api.javafx.FXAgent]].
 4. Having trouble? [[Check out the Common Problems page|Common Problems]].
