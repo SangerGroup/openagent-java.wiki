@@ -1,7 +1,7 @@
 First, you need to [[add OpenAgent to your build path|Adding the OpenAgent JAR to your build path in Eclipse]].
 After you've added OpenAgent to your project, do this:
 
-1. Add `implements AgentApplication` to your class definition. Your class line should look like this: `public class <project name> implements AgentApplication {`
+1. In your main file, add `implements AgentApplication` to your class definition. Your class line should look like this: `public class <project name> implements AgentApplication {`
 2. Override the OpenAgent methods with these signatures: `public void configure(JFrame, FXAgent)`, and `public void show(JFrame, FXAgent)`. An empty OpenAgent application looks like this:
 
 ```java
